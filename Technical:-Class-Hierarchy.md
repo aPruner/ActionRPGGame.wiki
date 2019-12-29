@@ -1,3 +1,3 @@
-Here are some screenshots of the class hierarchy:
+Here are some screenshots of the class hierarchy for widgets (add other important ones later)
 
-insert screenshots here
+![](https://i.imgur.com/CVzVT76.png)
