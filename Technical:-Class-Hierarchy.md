@@ -2,4 +2,4 @@ Here are some screenshots of the class hierarchy for widgets (add other importan
 
 ![](https://i.imgur.com/CVzVT76.png)
 
-The above diagram shows that each Gui is composed of up to N widgets, each being a window, display, or text widget.
+Each Gui is essentially defined by its root GuiWidget. GuiWidgets themselves contain up to M widgets in an array. When a Gui is drawn, the root GuiWidget is drawn, which then recursively draws all of its descendant widgets.
