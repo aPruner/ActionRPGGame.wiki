@@ -1,0 +1,1 @@
+This game features an inventory and item system similar to that in Runescape or World of Warcraft. The player can encounter items on the ground which can be picked up, and stored in a backpack that is essentially a grid of item stacks. Some items can be stacked (such as potions), while others cannot (such as weapons and equipment).
